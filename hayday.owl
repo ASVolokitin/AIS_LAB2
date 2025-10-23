@@ -1,0 +1,2227 @@
+<?xml version="1.0"?>
+<rdf:RDF xmlns="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday/"
+     xml:base="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday/"
+     xmlns:owl="http://www.w3.org/2002/07/owl#"
+     xmlns:rdf="http://www.w3.org/1999/02/22-rdf-syntax-ns#"
+     xmlns:xml="http://www.w3.org/XML/1998/namespace"
+     xmlns:xsd="http://www.w3.org/2001/XMLSchema#"
+     xmlns:rdfs="http://www.w3.org/2000/01/rdf-schema#"
+     xmlns:hayday="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#">
+    <owl:Ontology rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday">
+        <rdfs:comment>Hay Day gameplay ontology</rdfs:comment>
+    </owl:Ontology>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Object Properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#eats -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#eats">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isFeedFor"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#growsOn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#growsOn">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isFeedFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isFeedFor">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isPlaceOfLifeFor -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isPlaceOfLifeFor">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#livesIn"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isProducedBy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isProducedBy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#produces"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isProducingComponentOf -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isProducingComponentOf">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isRequiredForUpgrade -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isRequiredForUpgrade">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresSupplyForUpgade"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isStoredIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isStoredIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+        <owl:inverseOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#stores"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#livesIn -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#livesIn">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#produces -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#produces">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmount -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmount">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmountToProduce -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmountToProduce">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmount"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamonds -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamonds">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamondsToSkipWait -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamondsToSkipWait">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamonds"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresIngredientToProduce -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresIngredientToProduce">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevel -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevel">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevel"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuilding -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuilding">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingFirst -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingFirst">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuilding"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingSecond -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingSecond">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuilding"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterFirst -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterFirst">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterSecond -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterSecond">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterThird -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterThird">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToBuild -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToBuild">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToGrow -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToGrow">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToProduce -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToProduce">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoney -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoney">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuy -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuy">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoney"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalFirst -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalFirst">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalSecond -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalSecond">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalThird -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalThird">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuilding -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuilding">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuy"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingFirst -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingFirst">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuilding"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingSecond -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingSecond">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuilding"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresSupplyForUpgade -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresSupplyForUpgade">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#stores -->
+
+    <owl:ObjectProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#stores">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isConnectedWith"/>
+    </owl:ObjectProperty>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Data properties
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodates -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodates"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodatesAnimals -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodatesAnimals">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodates"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodatesProducts -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodatesProducts">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#accomodates"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costs -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costs">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costsDefault -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costsDefault">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costs"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costsMax -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costsMax">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costs"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2002/07/owl#real"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costsMin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costsMin">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#costs"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#gives -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#gives"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExp -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExp">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#gives"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExpFromCollection -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExpFromCollection">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExp"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExpFromProduction -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExpFromProduction">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesExp"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoney -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoney">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#gives"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollection -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollection">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoney"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollectionDefault -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollectionDefault">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollectionMax -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollectionMax">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollectionMin -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollectionMin">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#givesMoneyFromCollection"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#has -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#has"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#hasAnimalsPerCoop -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#hasAnimalsPerCoop">
+        <rdfs:subPropertyOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#has"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requires">
+        <rdfs:subPropertyOf rdf:resource="http://www.w3.org/2002/07/owl#topDataProperty"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmount -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmount"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmountToProduce -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresAmountToProduce"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamonds -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamonds"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamondsToSkipWait -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresDiamondsToSkipWait"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevel -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevel">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuy -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuilding -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuilding"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingFirst -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingFirst"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingSecond -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyBuildingSecond"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelter"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterFirst -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterFirst"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterSecond -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterSecond"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterThird -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresLevelToBuyShelterThird"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutes">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToBuild -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToBuild"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToGrow -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToGrow">
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#int"/>
+        <rdfs:range rdf:resource="http://www.w3.org/2001/XMLSchema#integer"/>
+    </owl:DatatypeProperty>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToProduce -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMinutesToProduce"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoney -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoney"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuy -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuy"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimal"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalFirst -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalFirst"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalSecond -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalSecond"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalThird -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyAnimalThird"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuilding -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuilding"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingFirst -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingFirst"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingSecond -->
+
+    <owl:DatatypeProperty rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#requiresMoneyToBuyBuildingSecond"/>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Classes
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isPlaceOfLifeFor"/>
+                <owl:someValuesFrom rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggsRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggsRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BarnBuildingSupply -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BarnBuildingSupply">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BuildingSupply"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BreadRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BreadRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugarRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugarRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Building -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Building"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BuildingSupply -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BuildingSupply">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Supply"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButterRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButterRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcornRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcornRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CheeseRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CheeseRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CookieRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CookieRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBreadRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBreadRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CreamRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CreamRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop">
+        <rdfs:subClassOf>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#growsOn"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingPlace"/>
+            </owl:Restriction>
+        </rdfs:subClassOf>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingPlace -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingPlace"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct">
+        <owl:equivalentClass>
+            <owl:Restriction>
+                <owl:onProperty rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#isFeedFor"/>
+                <owl:qualifiedCardinality rdf:datatype="http://www.w3.org/2001/XMLSchema#nonNegativeInteger">1</owl:qualifiedCardinality>
+                <owl:onClass rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+            </owl:Restriction>
+        </owl:equivalentClass>
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Product"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheeseRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheeseRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Supply"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LoomProduct -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LoomProduct">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Product"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Product"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#RecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PancakeRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PancakeRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Product -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Product"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Building"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Recipe -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Recipe">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Util"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#RecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#RecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Recipe"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SiloBuildingSupply -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SiloBuildingSupply">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BuildingSupply"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#StorageBuilding -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#StorageBuilding">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Building"/>
+    </owl:Class>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Supply -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Supply"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Util -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Util"/>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugarRecipeComponent -->
+
+    <owl:Class rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugarRecipeComponent">
+        <rdfs:subClassOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProductRecipeComponent"/>
+    </owl:Class>
+    
+
+
+    <!-- 
+    ///////////////////////////////////////////////////////////////////////////////////////
+    //
+    // Individuals
+    //
+    ///////////////////////////////////////////////////////////////////////////////////////
+     -->
+
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Apple -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Apple">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingTree"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">39</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">960</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">960</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Axe -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Axe">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">36</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pig"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">240</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggs -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggs">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BbqGrill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">56</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">201</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">24</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">11</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon_BaconAndEggsRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon_BaconAndEggsRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggsRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggs"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bakery -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bakery">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bread"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:accomodatesProducts>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresLevel>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#StorageBuilding"/>
+        <hayday:requiresSupplyForUpgade rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bolt"/>
+        <hayday:requiresSupplyForUpgade rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#DuctTape"/>
+        <hayday:requiresSupplyForUpgade rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Plank"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggs"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BlueWoolyHat"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bread"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcorn"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cheese"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenFeed"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cookie"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBread"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CottonFabric"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowFeed"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cream"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pancake"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigFeed"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Popcorn"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepFeed"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sweater"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugar"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wool"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BbqGrill -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BbqGrill">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggs"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pancake"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:accomodatesProducts>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:requiresLevel>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">480</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">730</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BlueWoolyHat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BlueWoolyHat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LoomProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Loom"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">31</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">111</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bolt -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bolt">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BarnBuildingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bread -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bread">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bakery"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">21</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SugarMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar_CookieRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar_CookieRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CookieRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cookie"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar_PancakeRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar_PancakeRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PancakeRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pancake"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dairy"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">82</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter_ButteredPopcornRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter_ButteredPopcornRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcornRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcorn"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcorn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcorn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornPot"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">35</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">126</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Carrot -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Carrot">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cheese -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cheese">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dairy"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">34</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">122</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Chicken -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Chicken">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+        <hayday:eats rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenFeed"/>
+        <hayday:livesIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenCoop"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg"/>
+        <hayday:requiresDiamondsToSkipWait rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresDiamondsToSkipWait>
+        <hayday:requiresLevelToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevelToBuy>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMinutesToProduce>
+        <hayday:requiresMoneyToBuyAnimalFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMoneyToBuyAnimalFirst>
+        <hayday:requiresMoneyToBuyAnimalSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">140</hayday:requiresMoneyToBuyAnimalSecond>
+        <hayday:requiresMoneyToBuyAnimalThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:requiresMoneyToBuyAnimalThird>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenCoop -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenCoop">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter"/>
+        <hayday:isPlaceOfLifeFor rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Chicken"/>
+        <hayday:accomodatesAnimals rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:accomodatesAnimals>
+        <hayday:requiresLevelToBuyShelterFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevelToBuyShelterFirst>
+        <hayday:requiresLevelToBuyShelterSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12</hayday:requiresLevelToBuyShelterSecond>
+        <hayday:requiresLevelToBuyShelterThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">23</hayday:requiresLevelToBuyShelterThird>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenFeed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenFeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cookie -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cookie">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bakery"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">29</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">104</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresLevel>
+        <hayday:requiresMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMinutes>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBread -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBread">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bakery"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">72</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn_ButteredPopcornRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn_ButteredPopcornRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcornRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcorn"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn_CornBreadRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn_CornBreadRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBreadRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBread"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn_PopcornRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn_PopcornRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Popcorn"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cotton -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cotton">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">28</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CottonFabric -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CottonFabric">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LoomProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Loom"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">108</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cow -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cow">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+        <hayday:eats rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowFeed"/>
+        <hayday:livesIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowPasture"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk"/>
+        <hayday:requiresDiamondsToSkipWait rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:requiresDiamondsToSkipWait>
+        <hayday:requiresLevelToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:requiresLevelToBuy>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+        <hayday:requiresMoneyToBuyAnimalFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hayday:requiresMoneyToBuyAnimalFirst>
+        <hayday:requiresMoneyToBuyAnimalSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">600</hayday:requiresMoneyToBuyAnimalSecond>
+        <hayday:requiresMoneyToBuyAnimalThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1150</hayday:requiresMoneyToBuyAnimalThird>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowFeed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowFeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowPasture -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowPasture">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter"/>
+        <hayday:isPlaceOfLifeFor rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cow"/>
+        <hayday:accomodatesAnimals rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodatesAnimals>
+        <hayday:requiresLevelToBuyShelterFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:requiresLevelToBuyShelterFirst>
+        <hayday:requiresLevelToBuyShelterSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:requiresLevelToBuyShelterSecond>
+        <hayday:requiresLevelToBuyShelterThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">27</hayday:requiresLevelToBuyShelterThird>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cream -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cream">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cream"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">72</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:requiresLevel>
+        <hayday:requiresMinutes rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutes>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingPlace"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingTree -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingTree">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingPlace"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dairy -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dairy">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cheese"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cream"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheese"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:accomodatesProducts>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:requiresLevel>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#DuctTape -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#DuctTape">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BarnBuildingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dynamite -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dynamite">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Chicken"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_BaconAndEggsRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_BaconAndEggsRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggsRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BaconAndEggs"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_CookieRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_CookieRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CookieRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cookie"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_CornBreadRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_CornBreadRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBreadRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CornBread"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_PancakeRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg_PancakeRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PancakeRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pancake"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Egg"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ChickenFeed"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CowFeed"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatFeed"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigFeed"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepFeed"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:accomodatesProducts>
+        <hayday:requiresLevelToBuyBuildingFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:requiresLevelToBuyBuildingFirst>
+        <hayday:requiresLevelToBuyBuildingSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">12</hayday:requiresLevelToBuyBuildingSecond>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuyBuildingFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresMoneyToBuyBuildingFirst>
+        <hayday:requiresMoneyToBuyBuildingSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3200</hayday:requiresMoneyToBuyBuildingSecond>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Goat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Goat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+        <hayday:eats rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatFeed"/>
+        <hayday:livesIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatYard"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatMilk"/>
+        <hayday:requiresDiamondsToSkipWait rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresDiamondsToSkipWait>
+        <hayday:requiresLevelToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:requiresLevelToBuy>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">480</hayday:requiresMinutesToProduce>
+        <hayday:requiresMoneyToBuyAnimalFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2150</hayday:requiresMoneyToBuyAnimalFirst>
+        <hayday:requiresMoneyToBuyAnimalSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5400</hayday:requiresMoneyToBuyAnimalSecond>
+        <hayday:requiresMoneyToBuyAnimalThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8650</hayday:requiresMoneyToBuyAnimalThird>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheese -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheese">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Dairy"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">45</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">162</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">33</hayday:requiresLevel>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">90</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatFeed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatFeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatMilk -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatMilk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Goat"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">64</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">480</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatMilk_GoatCheeseRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatMilk_GoatCheeseRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheeseRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatCheese"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatMilk"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatYard -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#GoatYard">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter"/>
+        <hayday:isPlaceOfLifeFor rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Goat"/>
+        <hayday:accomodates rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodates>
+        <hayday:accomodatesAnimals rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodatesAnimals>
+        <hayday:requiresLevelToBuyShelterFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:requiresLevelToBuyShelterFirst>
+        <hayday:requiresLevelToBuyShelterSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">70</hayday:requiresLevelToBuyShelterSecond>
+        <hayday:requiresLevelToBuyShelterThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hayday:requiresLevelToBuyShelterThird>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Indigo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Indigo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">25</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Loom -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Loom">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BlueWoolyHat"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CottonFabric"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sweater"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:accomodatesProducts>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17</hayday:requiresLevel>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1440</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuyBuilding rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3200</hayday:requiresMoneyToBuyBuilding>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cow"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">60</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk_ButterRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk_ButterRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButterRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Butter"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk_CheeseRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk_CheeseRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CheeseRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cheese"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk_CreamRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk_CreamRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CreamRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cream"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Milk"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Nail -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Nail">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SiloBuildingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pancake -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pancake">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BbqGrill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">108</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pig -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pig">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+        <hayday:eats rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigFeed"/>
+        <hayday:livesIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigPen"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bacon"/>
+        <hayday:requiresDiamondsToSkipWait rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:requiresDiamondsToSkipWait>
+        <hayday:requiresLevelToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresLevelToBuy>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">240</hayday:requiresMinutesToProduce>
+        <hayday:requiresMoneyToBuyAnimalFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">500</hayday:requiresMoneyToBuyAnimalFirst>
+        <hayday:requiresMoneyToBuyAnimalSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1400</hayday:requiresMoneyToBuyAnimalSecond>
+        <hayday:requiresMoneyToBuyAnimalThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2300</hayday:requiresMoneyToBuyAnimalThird>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigFeed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigFeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigPen -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PigPen">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter"/>
+        <hayday:isPlaceOfLifeFor rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pig"/>
+        <hayday:accomodates rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodates>
+        <hayday:accomodatesAnimals rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodatesAnimals>
+        <hayday:requiresLevelToBuyShelterFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:requiresLevelToBuyShelterFirst>
+        <hayday:requiresLevelToBuyShelterSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</hayday:requiresLevelToBuyShelterSecond>
+        <hayday:requiresLevelToBuyShelterThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:requiresLevelToBuyShelterThird>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">150</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Plank -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Plank">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BarnBuildingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Popcorn -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Popcorn">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornPot"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornPot -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#PopcornPot">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ButteredPopcorn"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Popcorn"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:accomodatesProducts>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</hayday:requiresLevel>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">480</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuyBuilding rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">650</hayday:requiresMoneyToBuyBuilding>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pumpkin -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pumpkin">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">32</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">180</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">180</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Raspberry -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Raspberry">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">46</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">9</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">19</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1880</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1880</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Saw -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Saw">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">54</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Screw -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Screw">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SiloBuildingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sheep -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sheep">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Animal"/>
+        <hayday:eats rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepFeed"/>
+        <hayday:livesIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepPasture"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wool"/>
+        <hayday:requiresDiamondsToSkipWait rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">8</hayday:requiresDiamondsToSkipWait>
+        <hayday:requiresLevelToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</hayday:requiresLevelToBuy>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">360</hayday:requiresMinutesToProduce>
+        <hayday:requiresMoneyToBuyAnimalFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">800</hayday:requiresMoneyToBuyAnimalFirst>
+        <hayday:requiresMoneyToBuyAnimalSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2300</hayday:requiresMoneyToBuyAnimalSecond>
+        <hayday:requiresMoneyToBuyAnimalThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3800</hayday:requiresMoneyToBuyAnimalThird>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepFeed -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepFeed">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#FeedMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepPasture -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SheepPasture">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalShelter"/>
+        <hayday:isPlaceOfLifeFor rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sheep"/>
+        <hayday:accomodates rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodates>
+        <hayday:accomodatesAnimals rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:accomodatesAnimals>
+        <hayday:requiresLevelToBuyShelterFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</hayday:requiresLevelToBuyShelterFirst>
+        <hayday:requiresLevelToBuyShelterSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">26</hayday:requiresLevelToBuyShelterSecond>
+        <hayday:requiresLevelToBuyShelterThird rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42</hayday:requiresLevelToBuyShelterThird>
+        <hayday:requiresMoneyToBuy rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">300</hayday:requiresMoneyToBuy>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Shovel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Shovel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">108</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Silo -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Silo">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#StorageBuilding"/>
+        <hayday:requiresSupplyForUpgade rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Nail"/>
+        <hayday:requiresSupplyForUpgade rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Screw"/>
+        <hayday:requiresSupplyForUpgade rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WoodPanel"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Apple"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Carrot"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Corn"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cotton"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Indigo"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Pumpkin"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Raspberry"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Soybean"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane"/>
+        <hayday:stores rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat"/>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Soybean -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Soybean">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">10</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#int">5</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#int">20</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SugarMill -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SugarMill">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#ProductionBuilding"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar"/>
+        <hayday:produces rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugar"/>
+        <hayday:accomodatesProducts rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:accomodatesProducts>
+        <hayday:requiresLevelToBuyBuildingFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">7</hayday:requiresLevelToBuyBuildingFirst>
+        <hayday:requiresLevelToBuyBuildingSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">76</hayday:requiresLevelToBuyBuildingSecond>
+        <hayday:requiresMinutesToBuild rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">360</hayday:requiresMinutesToBuild>
+        <hayday:requiresMoneyToBuyBuildingFirst rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">350</hayday:requiresMoneyToBuyBuildingFirst>
+        <hayday:requiresMoneyToBuyBuildingSecond rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">200000</hayday:requiresMoneyToBuyBuildingSecond>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">4</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#int">3</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#int">7</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#int">30</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">30</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane_BrownSugarRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane_BrownSugarRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugarRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BrownSugar"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane_WhiteSugarRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane_WhiteSugarRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugarRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugar"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sugarcane"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sweater -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sweater">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LoomProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Loom"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">42</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">151</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">18</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">17</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">120</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#TntBarrel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#TntBarrel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#LandClearingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">20</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">72</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Crop"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CultivatingField"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#int">1</hayday:requiresLevel>
+        <hayday:requiresMinutesToGrow rdf:datatype="http://www.w3.org/2001/XMLSchema#int">2</hayday:requiresMinutesToGrow>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat_BreadRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat_BreadRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#BreadRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Bread"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">3</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat_CookieRecipeComponent -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat_CookieRecipeComponent">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#CookieRecipeComponent"/>
+        <hayday:isProducingComponentOf rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Cookie"/>
+        <hayday:requiresIngredientToProduce rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wheat"/>
+        <hayday:requiresAmountToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">2</hayday:requiresAmountToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugar -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WhiteSugar">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#MealProduct"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SugarMill"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">14</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">50</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromProduction rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">6</hayday:givesExpFromProduction>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">13</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">40</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WoodPanel -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#WoodPanel">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#SiloBuildingSupply"/>
+        <hayday:isStoredIn rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Barn"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">75</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">270</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:requiresLevel>
+    </owl:NamedIndividual>
+    
+
+
+    <!-- http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wool -->
+
+    <owl:NamedIndividual rdf:about="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Wool">
+        <rdf:type rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#AnimalGood"/>
+        <hayday:isProducedBy rdf:resource="http://www.semanticweb.org/sasha/ontologies/2025/8/hayday#Sheep"/>
+        <hayday:costsDefault rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">15</hayday:costsDefault>
+        <hayday:costsMax rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">54</hayday:costsMax>
+        <hayday:costsMin rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">1</hayday:costsMin>
+        <hayday:givesExpFromCollection rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">5</hayday:givesExpFromCollection>
+        <hayday:requiresLevel rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">16</hayday:requiresLevel>
+        <hayday:requiresMinutesToProduce rdf:datatype="http://www.w3.org/2001/XMLSchema#decimal">360</hayday:requiresMinutesToProduce>
+    </owl:NamedIndividual>
+</rdf:RDF>
+
+
+
+<!-- Generated by the OWL API (version 4.5.29.2024-05-13T12:11:03Z) https://github.com/owlcs/owlapi -->
+
